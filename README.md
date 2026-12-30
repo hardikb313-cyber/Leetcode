@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/hardikb313-cyber/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -17,6 +18,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/hardikb313-cyber/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -57,6 +59,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/hardikb313-cyber/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bucket Sort
