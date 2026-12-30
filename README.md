@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
+| [1046-last-stone-weight](https://github.com/hardikb313-cyber/Leetcode/tree/master/1046-last-stone-weight) |
 ## Hash Table
 |  |
 | ------- |
@@ -34,4 +35,8 @@
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/hardikb313-cyber/Leetcode/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
