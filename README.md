@@ -8,6 +8,7 @@
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
 | [1046-last-stone-weight](https://github.com/hardikb313-cyber/Leetcode/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/hardikb313-cyber/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -18,6 +19,7 @@
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
 | [1207-unique-number-of-occurrences](https://github.com/hardikb313-cyber/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## Math
@@ -56,6 +58,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -73,4 +76,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
