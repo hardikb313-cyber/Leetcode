@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
@@ -14,6 +15,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
@@ -47,10 +49,12 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
@@ -59,9 +63,14 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/hardikb313-cyber/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
