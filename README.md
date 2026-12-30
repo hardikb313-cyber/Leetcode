@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
 | [1046-last-stone-weight](https://github.com/hardikb313-cyber/Leetcode/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/hardikb313-cyber/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -14,6 +15,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/hardikb313-cyber/Leetcode/tree/master/0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
 | [1207-unique-number-of-occurrences](https://github.com/hardikb313-cyber/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## Math
@@ -40,5 +42,26 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/hardikb313-cyber/Leetcode/tree/master/1046-last-stone-weight) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Sorting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
