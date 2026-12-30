@@ -15,6 +15,7 @@
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
 | [1046-last-stone-weight](https://github.com/hardikb313-cyber/Leetcode/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/hardikb313-cyber/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/hardikb313-cyber/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0705-design-hashset](https://github.com/hardikb313-cyber/Leetcode/tree/master/0705-design-hashset) |
 | [1207-unique-number-of-occurrences](https://github.com/hardikb313-cyber/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/hardikb313-cyber/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
 |  |
 | ------- |
@@ -65,6 +67,7 @@
 | [0217-contains-duplicate](https://github.com/hardikb313-cyber/Leetcode/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/hardikb313-cyber/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hardikb313-cyber/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/hardikb313-cyber/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -94,4 +97,8 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hardikb313-cyber/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/hardikb313-cyber/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
